@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>Invernadero</RootNamespace>
+    <AssemblyName>AnfibiaGreenhouse</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- En .NET 8 el puerto serie NO viene incluido: se descarga de NuGet (hace falta internet la primera vez) -->
+    <PackageReference Include="System.IO.Ports" Version="8.0.0" />
+  </ItemGroup>
+
+</Project>
